@@ -1,0 +1,1 @@
+package com.example.alumni.repository; import com.example.alumni.model.Story; import org.springframework.data.jpa.repository.JpaRepository; public interface StoryRepository extends JpaRepository<Story, Long>{}

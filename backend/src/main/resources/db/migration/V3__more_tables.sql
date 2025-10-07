@@ -1,0 +1,5 @@
+
+CREATE TABLE events (id BIGINT AUTO_INCREMENT PRIMARY KEY, title VARCHAR(255), description TEXT, date DATE, location VARCHAR(255), category VARCHAR(100));
+CREATE TABLE news (id BIGINT AUTO_INCREMENT PRIMARY KEY, title VARCHAR(255), summary TEXT, image VARCHAR(255), date DATE);
+CREATE TABLE alumni_profiles (id BIGINT AUTO_INCREMENT PRIMARY KEY, first_name VARCHAR(100), last_name VARCHAR(100), email VARCHAR(255), degree VARCHAR(100), graduation_year VARCHAR(20), industry VARCHAR(100), company VARCHAR(100), position VARCHAR(100));
+CREATE TABLE stories (id BIGINT AUTO_INCREMENT PRIMARY KEY, title VARCHAR(255), content TEXT, author VARCHAR(100), approved BOOLEAN);

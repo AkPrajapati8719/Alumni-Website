@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alumni Stories - University Alumni Network</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fadeIn {
+        animation: fadeIn 0.8s ease-out;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "primary-indigo": "#4F46E5",
+              "primary-dark-blue": "#312E81",
+              "accent-teal": "#14B8A6",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-gray-50">
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <div class="flex-shrink-0">
+            <h1 class="text-2xl font-extrabold text-primary-indigo tracking-wider">
+             Alumni Network
+            </h1>
+          </div>
+          <div class="hidden md:block">
+            <div class="ml-10 flex items-baseline space-x-4">
+              <a
+                href="index.html"
+                class="text-gray-700 hover:text-primary-indigo px-3 py-2 rounded-md text-sm font-medium transition duration-300"
+                >Home</a
+              >
+              <div class="relative group">
+                <button
+                  class="text-gray-700 hover:text-primary-indigo px-3 py-2 rounded-md text-sm font-medium flex items-center transition duration-300"
+                >
+                  About Us <i class="fas fa-chevron-down ml-1"></i>
+                </button>
+                <div
+                  class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300"
+                >
+                  <a
+                    href="about.html#mission"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition duration-300"
+                    >Mission & Vision</a
+                  >
+                  <a
+                    href="about.html#team"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition duration-300"
+                    >Team</a
+                  >
+                  <a
+                    href="about.html#gallery"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition duration-300"
+                    >Gallery</a
+                  >
+                  <a
+                    href="about.html#news"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition duration-300"
+                    >News</a
+                  >
+                </div>
+              </div>
+              <div class="relative group">
+                <button
+                  class="text-gray-700 hover:text-primary-indigo px-3 py-2 rounded-md text-sm font-medium flex items-center transition duration-300"
+                >
+                  Programs & Events <i class="fas fa-chevron-down ml-1"></i>
+                </button>
+                <div
+                  class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300"
+                >
+                  <a
+                    href="events.html"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition duration-300"
+                    >Event Calendar</a
+                  >
+                  <a
+                    href="events.html#registration"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition duration-300"
+                    >Registration</a
+                  >
+                  <a
+                    href="events.html#sponsorship"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition duration-300"
+                    >Sponsorship</a
+                  >
+                </div>
+              </div>
+              <div class="relative group">
+                <button
+                  class="text-primary-indigo px-3 py-2 rounded-md text-sm font-medium flex items-center transition duration-300"
+                >
+                  Alumni Stories <i class="fas fa-chevron-down ml-1"></i>
+                </button>
+                <div
+                  class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300"
+                >
+                  <a
+                    href="#featured"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition duration-300"
+                    >Featured Alumni</a
+                  >
+                  <a
+                    href="#submit"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition duration-300"
+                    >Submit Story</a
+                  >
+                </div>
+              </div>
+              <div class="relative group">
+                <button
+                  class="text-gray-700 hover:text-primary-indigo px-3 py-2 rounded-md text-sm font-medium flex items-center transition duration-300"
+                >
+                  Alumni Portal <i class="fas fa-chevron-down ml-1"></i>
+                </button>
+                <div
+                  class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300"
+                >
+                  <a
+                    href="portal.html#login"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition duration-300"
+                    >Login</a
+                  >
+                  <a
+                    href="portal.html#register"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Register</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="md:hidden">
+            <button
+              id="mobile-menu-button"
+              class="text-gray-700 hover:text-primary-indigo focus:outline-none focus:text-primary-indigo transition duration-300"
+            >
+              <i class="fas fa-bars text-xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="mobile-menu" class="md:hidden hidden">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+          <a
+            href="index.html"
+            class="text-gray-700 hover:text-primary-indigo block px-3 py-2 rounded-md text-base font-medium transition duration-300"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="text-gray-700 hover:text-primary-indigo block px-3 py-2 rounded-md text-base font-medium transition duration-300"
+            >About Us</a
+          >
+          <a
+            href="events.html"
+            class="text-gray-700 hover:text-primary-indigo block px-3 py-2 rounded-md text-base font-medium transition duration-300"
+            >Events</a
+          >
+          <a
+            href="stories.html"
+            class="text-primary-indigo block px-3 py-2 rounded-md text-base font-medium transition duration-300"
+            >Alumni Stories</a
+          >
+          <a
+            href="portal.html"
+            class="text-gray-700 hover:text-primary-indigo block px-3 py-2 rounded-md text-base font-medium transition duration-300"
+            >Alumni Portal</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <section
+      class="relative bg-cover bg-center bg-no-repeat text-white py-20 animate-fadeIn"
+      style="background-image: url('images/image13.jpg')"
+    >
+      <!-- Overlay to darken the background -->
+      <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Alumni Stories</h1>
+        <p class="text-xl md:text-2xl max-w-3xl mx-auto backdrop-blur-sm">
+          Discover inspiring journeys and achievements of our remarkable alumni
+          community.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-16 bg-white animate-fadeIn">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2
+            class="text-3xl md:text-4xl font-extrabold text-primary-indigo mb-4"
+          >
+            Alumni Spotlight
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Get inspired by the success stories of our graduates.
+          </p>
+        </div>
+
+        <div
+          class="bg-gray-100 rounded-2xl shadow-xl overflow-hidden md:flex md:items-center transform transition-all duration-300 hover:scale-[1.01] hover:shadow-2xl mb-8"
+        >
+          <div class="md:w-1/2 p-6 md:p-8 flex justify-center items-center">
+            <img
+              src="images/image9.jpg"
+              alt="Interviewee"
+              class="w-full h-auto object-cover rounded-lg shadow-lg transform transition-transform duration-300 hover:scale-105"
+            />
+          </div>
+          <div class="md:w-1/2 p-6 md:p-8 flex flex-col justify-center">
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">
+            Vibhor Goswami
+            </h3>
+            <p class="text-lg text-primary-indigo font-medium mb-4">
+              Class of '18 | Software Engineer at Google
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-4">
+              "I would like to sincerely express my gratitude to all the teachers, mentors,
+              and staff members of PGOI who continuously guided, supported, and encouraged me
+              throughout my academic journey. The institute provided me not only with knowledge
+              and technical skills but also with the right environment, motivation, and opportunities
+              to learn, innovate, and grow. The strong foundation built at PGOI played a significant role in shaping
+              my career path and helping me develop the confidence to face real-world challenges.
+              Today, I feel proud to say that I am working as a successful
+              engineer at Microsoft, US,and I owe a great part of this achievement to 
+              the invaluable contribution of PGOI in my professional
+              and personal development."
+            </p>
+            <a
+              href="#"
+              class="inline-block mt-2 text-accent-teal font-semibold hover:text-primary-indigo transition duration-300 flex items-center group"
+            >
+              Read Full Interview
+              <i
+                class="fas fa-arrow-right ml-2 transition-transform duration-300 group-hover:translate-x-1"
+              ></i>
+            </a>
+          </div>
+        </div>
+        <div
+          class="bg-gray-100 rounded-2xl shadow-xl overflow-hidden md:flex md:items-center transform transition-all duration-300 hover:scale-[1.01] hover:shadow-2xl"
+        >
+          <!-- Text Content on Left -->
+          <div class="md:w-1/2 p-6 md:p-8 flex flex-col justify-center">
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">
+            Pankaj Singh
+            </h3>
+            <p class="text-lg text-primary-indigo font-medium mb-4">
+              Class of '18 | Software Engineer at Microsoft
+            </p>
+            <p class="text-gray-700 leading-relaxed mb-4">
+              "I feel truly privileged to express my heartfelt gratitude to the respected teachers and
+              staff members of PGOI who played a vital role in shaping both my academic journey and personal
+              growth. Their continuous guidance, motivation, and support enabled me to develop not only strong
+              technical skills but also values like discipline, teamwork, and confidence. The environment at PGOI
+              encouraged me to explore, innovate, and push my limits beyond the classroom. The knowledge and
+              experiences I gained here have become the backbone of my professional career. Today, as I proudly
+              work with Infosys in Bangalore, I strongly believe that the foundation built at PGOI has been the
+              key driver of my success and achievements."
+            </p>
+            <a
+              href="#"
+              class="inline-block mt-2 text-accent-teal font-semibold hover:text-primary-indigo transition duration-300 flex items-center group"
+            >
+              Read Full Interview
+              <i
+                class="fas fa-arrow-right ml-2 transition-transform duration-300 group-hover:translate-x-1"
+              ></i>
+            </a>
+          </div>
+
+          <!-- Image on Right -->
+          <div class="md:w-1/2 p-6 md:p-8 flex justify-center items-center">
+            <img
+              src="images/image10.jpg"
+              alt="Interviewee"
+              class="w-full h-auto object-cover rounded-lg shadow-lg transform transition-transform duration-300 hover:scale-105"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="py-16 bg-white animate-fadeIn">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Featured Alumni
+          </h2>
+          <p class="text-xl text-gray-600">
+            Celebrating the achievements and impact of our distinguished
+            graduates
+          </p>
+        </div>
+        <section class="py-16 bg-gray-100">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <!-- Card 1 -->
+              <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fadeIn p-6"
+              >
+                <div class="flex justify-center mb-4">
+                  <img
+                    src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+                    alt="Sarah Martinez"
+                    class="w-32 h-32 object-cover rounded-full shadow-md border-4 border-blue-500"
+                  />
+                </div>
+<h2 class="text-2xl font-bold text-gray-900 text-center mb-1">
+  Priya Sharma
+</h2>
+<p class="text-indigo-600 text-center font-medium mb-4">
+  Clinical Pharmacist
+</p>
+<p class="text-gray-700 text-sm mb-2">
+  <strong>Graduation:</strong> 2017
+</p>
+<p class="text-gray-700 text-sm mb-4">
+  <strong>Location:</strong> Delhi, India
+</p>
+<!-- Story -->
+<div class="text-gray-600 text-sm mb-4">
+  <p>
+    "Studying Pharmacy at <strong>PCST</strong> gave me the knowledge,
+    confidence, and exposure I needed to excel in healthcare. The guidance of
+    faculty members and the well-equipped labs inspired me to aim higher.
+    Today, I am proud to be working as a Clinical Pharmacist at Apollo
+    Hospitals and I credit my success to PCST."
+  </p>
+</div>
+<a
+  href="#"
+  target="_blank"
+  class="block bg-blue-600 text-white text-center py-2 rounded-lg font-semibold hover:bg-blue-700 transition duration-300"
+>
+  View LinkedIn
+</a>
+</div>
+
+<!-- Card 2 -->
+<div
+  class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fadeIn delay-100 p-6"
+>
+  <div class="flex justify-center mb-4">
+    <img
+      src="https://images.unsplash.com/photo-1502767089025-6572583495b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      alt="Arjun Patel"
+      class="w-32 h-32 object-cover rounded-full shadow-md border-4 border-green-500"
+    />
+  </div>
+  <h2 class="text-2xl font-bold text-gray-900 text-center mb-1">
+    Arjun Patel
+  </h2>
+  <p class="text-indigo-600 text-center font-medium mb-4">
+    Design Engineer
+  </p>
+  <p class="text-gray-700 text-sm mb-2">
+    <strong>Graduation:</strong> 2018
+  </p>
+  <p class="text-gray-700 text-sm mb-4">
+    <strong>Location:</strong> Jamshedpur, India
+  </p>
+  <!-- Story -->
+  <div class="text-gray-600 text-sm mb-4">
+    <p>
+      "My Mechanical Engineering journey at <strong>MPU</strong> shaped my
+      career path. The industrial visits and workshops gave me real-world
+      insights that textbooks alone could never provide. Today, I work as a
+      Design Engineer at Tata Motors, and I proudly attribute this achievement
+      to the strong foundation laid by MPU."
+    </p>
+  </div>
+  <a
+    href="#"
+    target="_blank"
+    class="block bg-blue-600 text-white text-center py-2 rounded-lg font-semibold hover:bg-blue-700 transition duration-300"
+  >
+    View LinkedIn
+  </a>
+</div>
+
+<!-- Card 3 -->
+<div
+  class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fadeIn delay-200 p-6"
+>
+  <div class="flex justify-center mb-4">
+    <img
+      src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      alt="Ritu Yadav"
+      class="w-32 h-32 object-cover rounded-full shadow-md border-4 border-purple-500"
+    />
+  </div>
+  <h2 class="text-2xl font-bold text-gray-900 text-center mb-1">
+    Ritu Yadav
+  </h2>
+  <p class="text-indigo-600 text-center font-medium mb-4">
+    Electrical Design Engineer
+  </p>
+  <p class="text-gray-700 text-sm mb-2">
+    <strong>Graduation:</strong> 2016
+  </p>
+  <p class="text-gray-700 text-sm mb-4">
+    <strong>Location:</strong> Pune, India
+  </p>
+  <!-- Story -->
+  <div class="text-gray-600 text-sm mb-4">
+    <p>
+      "The supportive environment at <strong>PCST</strong> during my Electrical
+      Engineering studies built my technical confidence. From labs to project
+      expos, every opportunity taught me valuable lessons. Today, I proudly
+      serve as an Electrical Design Engineer at Larsen & Toubro, and I give
+      full credit to PCST for shaping my journey."
+    </p>
+  </div>
+  <a
+    href="#"
+    target="_blank"
+    class="block bg-blue-600 text-white text-center py-2 rounded-lg font-semibold hover:bg-blue-700 transition duration-300"
+  >
+    View LinkedIn
+  </a>
+</div>
+
+<!-- Card 4 -->
+<div
+  class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fadeIn delay-200 p-6"
+>
+  <div class="flex justify-center mb-4">
+    <img
+      src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      alt="Vivek Singh"
+      class="w-32 h-32 object-cover rounded-full shadow-md border-4 border-aqua-500"
+    />
+  </div>
+  <h2 class="text-2xl font-bold text-gray-900 text-center mb-1">
+    Vivek Singh
+  </h2>
+  <p class="text-indigo-600 text-center font-medium mb-4">
+    Software Engineer
+  </p>
+  <p class="text-gray-700 text-sm mb-2">
+    <strong>Graduation:</strong> 2020
+  </p>
+  <p class="text-gray-700 text-sm mb-4">
+    <strong>Location:</strong> Hyderabad, India
+  </p>
+  <!-- Story -->
+  <div class="text-gray-600 text-sm mb-4">
+    <p>
+      "Studying CSE at <strong>MPU</strong> gave me the skills to compete in
+      coding competitions, hackathons, and real-world projects. These
+      experiences pushed me beyond my limits. Today, I work at Wipro as a
+      Software Engineer, and I proudly say MPU prepared me for every step of
+      the journey."
+    </p>
+  </div>
+  <a
+    href="#"
+    target="_blank"
+    class="block bg-blue-600 text-white text-center py-2 rounded-lg font-semibold hover:bg-blue-700 transition duration-300"
+  >
+    View LinkedIn
+  </a>
+</div>
+
+<!-- Card 5 -->
+<div
+  class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fadeIn delay-200 p-6"
+>
+  <div class="flex justify-center mb-4">
+    <img
+      src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      alt="Saloni Kumari"
+      class="w-32 h-32 object-cover rounded-full shadow-md border-4 border-yellow-500"
+    />
+  </div>
+  <h2 class="text-2xl font-bold text-gray-900 text-center mb-1">
+    Saloni Kumari
+  </h2>
+  <p class="text-indigo-600 text-center font-medium mb-4">
+    Web Developer
+  </p>
+  <p class="text-gray-700 text-sm mb-2">
+    <strong>Graduation:</strong> 2016
+  </p>
+  <p class="text-gray-700 text-sm mb-4">
+    <strong>Location:</strong> Mumbai, India
+  </p>
+  <!-- Story -->
+  <div class="text-gray-600 text-sm mb-4">
+    <p>
+      "The Computer Science program at <strong>PCST</strong> gave me a chance
+      to explore web technologies and sharpen my coding skills. With the help
+      of my mentors and peer learning, I secured a role as a Web Developer in
+      Mumbai. I will always cherish the strong support system I found at PCST."
+    </p>
+  </div>
+  <a
+    href="#"
+    target="_blank"
+    class="block bg-blue-600 text-white text-center py-2 rounded-lg font-semibold hover:bg-blue-700 transition duration-300"
+  >
+    View LinkedIn
+  </a>
+</div>
+
+<!-- Card 6 -->
+<div
+  class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fadeIn delay-200 p-6"
+>
+  <div class="flex justify-center mb-4">
+    <img
+      src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      alt="Preeti Kewat"
+      class="w-32 h-32 object-cover rounded-full shadow-md border-4 border-pink-700"
+    />
+  </div>
+  <h2 class="text-2xl font-bold text-gray-900 text-center mb-1">
+    Preeti Kewat
+  </h2>
+  <p class="text-indigo-600 text-center font-medium mb-4">
+    Senior Manager
+  </p>
+  <p class="text-gray-700 text-sm mb-2">
+    <strong>Graduation:</strong> 2016
+  </p>
+  <p class="text-gray-700 text-sm mb-4">
+    <strong>Location:</strong> Bhopal, India
+  </p>
+  <!-- Story -->
+  <div class="text-gray-600 text-sm mb-4">
+    <p>
+      "My years at <strong>MPU</strong> gave me a strong foundation not only in
+      academics but also in leadership and teamwork. The college encouraged me
+      to take part in fests, seminars, and projects, which developed my
+      managerial skills. Today, I work as a Senior Manager in a reputed firm in
+      Bhopal, and I proudly represent MPU as an alumna."
+    </p>
+        </div>
+        <a
+          href="#"
+          target="_blank"
+          class="block bg-blue-600 text-white text-center py-2 rounded-lg font-semibold hover:bg-blue-700 transition duration-300">
+            View LinkedIn
+            </a>
+            </div>
+          </div>
+          </div>
+        </section>
+        <div id="alumni-stories-container" class="space-y-12"></div>
+      </div>
+    </section>
+
+    <!-- <section class="py-16 bg-gray-100 animate-fadeIn">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">
+            Alumni Spotlight
+          </h2>
+          <p class="text-xl text-gray-600">
+            More success stories from our community
+          </p>
+        </div>
+
+        <div
+          id="alumni-spotlight-grid"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+        ></div>
+      </div>
+    </section> -->
+
+    <section id="submit" class="py-16 bg-white animate-fadeIn">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Share Your Story
+          </h2>
+          <p class="text-xl text-gray-600">
+            Inspire others by sharing your journey and achievements
+          </p>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl shadow-lg p-8">
+          <form id="story-submission-form" class="space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label
+                  for="story-first-name"
+                  class="block text-sm font-medium text-gray-700 mb-2"
+                  >First Name *</label
+                >
+                <input
+                  type="text"
+                  id="story-first-name"
+                  name="story-first-name"
+                  required
+                  class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-accent-teal focus:border-accent-teal transition duration-300"
+                />
+              </div>
+              <div>
+                <label
+                  for="story-last-name"
+                  class="block text-sm font-medium text-gray-700 mb-2"
+                  >Last Name *</label
+                >
+                <input
+                  type="text"
+                  id="story-last-name"
+                  name="story-last-name"
+                  required
+                  class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-accent-teal focus:border-accent-teal transition duration-300"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label
+                  for="story-email"
+                  class="block text-sm font-medium text-gray-700 mb-2"
+                  >Email Address *</label
+                >
+                <input
+                  type="email"
+                  id="story-email"
+                  name="story-email"
+                  required
+                  class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-accent-teal focus:border-accent-teal transition duration-300"
+                />
+              </div>
+              <div>
+                <label
+                  for="story-graduation-year"
+                  class="block text-sm font-medium text-gray-700 mb-2"
+                  >Graduation Year *</label
+                >
+                <select
+                  id="story-graduation-year"
+                  name="story-graduation-year"
+                  required
+                  class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-accent-teal focus:border-accent-teal transition duration-300"
+                >
+                  <option value="">Select Year</option>
+                  <option value="2024">2024</option>
+                  <option value="2023">2023</option>
+                  <option value="2022">2022</option>
+                  <option value="2021">2021</option>
+                  <option value="2020">2020</option>
+                  <option value="2019">2019</option>
+                  <option value="2018">2018</option>
+                  <option value="2017">2017</option>
+                  <option value="2016">2016</option>
+                  <option value="2015">2015</option>
+                  <option value="older">Before 2015</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label
+                  for="story-degree"
+                  class="block text-sm font-medium text-gray-700 mb-2"
+                  >Degree/Program</label
+                >
+                <input
+                  type="text"
+                  id="story-degree"
+                  name="story-degree"
+                  class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-accent-teal focus:border-accent-teal transition duration-300"
+                  placeholder="e.g., Bachelor of Science in Computer Science"
+                />
+              </div>
+              <div>
+                <label
+                  for="story-current-position"
+                  class="block text-sm font-medium text-gray-700 mb-2"
+                  >Current Position</label
+                >
+                <input
+                  type="text"
+                  id="story-current-position"
+                  name="story-current-position"
+                  class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-accent-teal focus:border-accent-teal transition duration-300"
+                  placeholder="e.g., Software Engineer at Tech Company"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label
+                for="story-title"
+                class="block text-sm font-medium text-gray-700 mb-2"
+                >Story Title *</label
+              >
+              <input
+                type="text"
+                id="story-title"
+                name="story-title"
+                required
+                class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-accent-teal focus:border-accent-teal transition duration-300"
+                placeholder="A compelling title for your story"
+              />
+            </div>
+
+            <div>
+              <label
+                for="story-content"
+                class="block text-sm font-medium text-gray-700 mb-2"
+                >Your Story *</label
+              >
+              <textarea
+                id="story-content"
+                name="story-content"
+                required
+                rows="8"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-accent-teal focus:border-accent-teal transition duration-300"
+                placeholder="Share your journey, challenges overcome, achievements, lessons learned, and advice for current students and fellow alumni. What impact has your education had on your career and personal life?"
+              ></textarea>
+              <p class="text-sm text-gray-500 mt-2">
+                Minimum 200 words. Please be authentic and inspiring.
+              </p>
+            </div>
+
+            <div>
+              <label
+                for="story-achievements"
+                class="block text-sm font-medium text-gray-700 mb-2"
+                >Key Achievements (Optional)</label
+              >
+              <textarea
+                id="story-achievements"
+                name="story-achievements"
+                rows="3"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-accent-teal focus:border-accent-teal transition duration-300"
+                placeholder="Awards, recognitions, publications, significant projects, etc."
+              ></textarea>
+            </div>
+
+            <div>
+              <label
+                for="story-linkedin"
+                class="block text-sm font-medium text-gray-700 mb-2"
+                >LinkedIn Profile (Optional)</label
+              >
+              <input
+                type="url"
+                id="story-linkedin"
+                name="story-linkedin"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-accent-teal focus:border-accent-teal transition duration-300"
+                placeholder="https://linkedin.com/in/yourprofile"
+              />
+            </div>
+
+            <div>
+              <label class="flex items-center">
+                <input
+                  type="checkbox"
+                  id="story-consent"
+                  name="story-consent"
+                  required
+                  class="rounded border-gray-300 text-primary-indigo shadow-sm focus:border-primary-indigo focus:ring focus:ring-primary-indigo focus:ring-opacity-50 transition duration-300"
+                />
+                <span class="ml-2 text-sm text-gray-700">
+                  I consent to having my story published on the alumni website
+                  and used in university marketing materials. *
+                </span>
+              </label>
+            </div>
+
+            <div>
+              <label class="flex items-center">
+                <input
+                  type="checkbox"
+                  id="story-photo-consent"
+                  name="story-photo-consent"
+                  class="rounded border-gray-300 text-primary-indigo shadow-sm focus:border-primary-indigo focus:ring focus:ring-primary-indigo focus:ring-opacity-50 transition duration-300"
+                />
+                <span class="ml-2 text-sm text-gray-700">
+                  I will provide a professional photo separately via email for
+                  publication.
+                </span>
+              </label>
+            </div>
+
+            <div class="text-center">
+              <button
+                type="submit"
+                class="bg-primary-indigo text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-dark-blue transition duration-300"
+              >
+                Submit Your Story
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 bg-primary-indigo text-white animate-fadeIn">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+          Join Our Alumni Community
+        </h2>
+        <p class="text-xl mb-8 max-w-3xl mx-auto">
+          Connect with fellow graduates, share experiences, and continue your
+          journey of growth and impact.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="portal.html#register"
+            class="bg-white text-primary-indigo px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300"
+            >Join the Network</a
+          >
+          <a
+            href="events.html"
+            class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-primary-indigo transition duration-300"
+            >Attend Events</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+            <div class="space-y-2 text-gray-300">
+              <p>
+                <i class="fas fa-map-marker-alt mr-2"></i>Patel Group of
+                Institute, Ratibad, Madhya Pradesh 462044
+              </p>
+              <p><i class="fas fa-phone mr-2"></i>0755 289 6281</p>
+              <p><i class="fas fa-envelope mr-2"></i>alumni@pgoi.edu</p>
+            </div>
+          </div>
+          <div>
+            <h3
+              class="text-lg font-semibold mb-4 border-b border-primary-indigo/50 pb-1"
+            >
+              Quick Links
+            </h3>
+            <div class="space-y-2 text-sm">
+              <a
+                href="index.html"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Home</a
+              >
+              <a
+                href="about.html"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >About Us</a
+              >
+              <a
+                href="events.html"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Events</a
+              >
+              <a
+                href="stories.html"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Alumni Stories</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <h3
+              class="text-lg font-semibold mb-4 border-b border-primary-indigo/50 pb-1"
+            >
+              Programs
+            </h3>
+            <div class="space-y-2 text-sm">
+              <a
+                href="#"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Mentorship</a
+              >
+              <a
+                href="#"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Professional Development</a
+              >
+              <a
+                href="#"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Networking</a
+              >
+              <a
+                href="#"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Volunteer Opportunities</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <h3
+              class="text-lg font-semibold mb-4 border-b border-primary-indigo/50 pb-1"
+            >
+              Follow Us
+            </h3>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="text-gray-300 hover:text-accent-teal active:text-accent-teal text-2xl transition duration-300 transform hover:scale-110 active:scale-110"
+                ><i class="fab fa-facebook-square"></i
+              ></a>
+              <a
+                href="#"
+                class="text-gray-300 hover:text-accent-teal active:text-accent-teal text-2xl transition duration-300 transform hover:scale-110 active:scale-110"
+                ><i class="fab fa-twitter-square"></i
+              ></a>
+              <a
+                href="#"
+                class="text-gray-300 hover:text-accent-teal active:text-accent-teal text-2xl transition duration-300 transform hover:scale-110 active:scale-110"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a
+                href="#"
+                class="text-gray-300 hover:text-accent-teal active:text-accent-teal text-2xl transition duration-300 transform hover:scale-110 active:scale-110"
+                ><i class="fab fa-instagram-square"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm"
+        >
+          <p>
+            &copy; 2025 PGOI Alumni Network. All rights reserved. | Built with
+            ❤️ and Tailwind CSS.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const mobileMenuButton = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      mobileMenuButton.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

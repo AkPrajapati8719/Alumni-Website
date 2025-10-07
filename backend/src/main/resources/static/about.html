@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - University Alumni Network</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "primary-indigo": "#4F46E5",
+              "accent-teal": "#14B8A6",
+            },
+            keyframes: {
+              fadeIn: {
+                "0%": { opacity: "0", transform: "translateY(10px)" },
+                "100%": { opacity: "1", transform: "translateY(0)" },
+              },
+            },
+            animation: {
+              fadeIn: "fadeIn 1s ease-out forwards",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-gray-50">
+    <!-- Navigation (Same as index.html) -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <div class="flex-shrink-0">
+            <h1
+              class="text-2xl font-extrabold text-primary-indigo tracking-wider"
+            >
+              Alumni Network
+            </h1>
+          </div>
+          <div class="hidden md:block">
+            <div class="ml-10 flex items-baseline space-x-4">
+              <a
+                href="index.html"
+                class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium"
+                >Home</a
+              >
+              <div class="relative group">
+                <button
+                  class="text-blue-600 hover:text-blue-800 px-3 py-2 rounded-md text-sm font-medium flex items-center"
+                >
+                  About Us <i class="fas fa-chevron-down ml-1"></i>
+                </button>
+                <div
+                  class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300"
+                >
+                  <a
+                    href="#mission"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Mission & Vision</a
+                  >
+                  <a
+                    href="#team"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Team</a
+                  >
+                  <a
+                    href="#gallery"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Gallery</a
+                  >
+                  <a
+                    href="#news"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >News</a
+                  >
+                </div>
+              </div>
+              <div class="relative group">
+                <button
+                  class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium flex items-center"
+                >
+                  Programs & Events <i class="fas fa-chevron-down ml-1"></i>
+                </button>
+                <div
+                  class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300"
+                >
+                  <a
+                    href="events.html"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Event Calendar</a
+                  >
+                  <a
+                    href="events.html#registration"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Registration</a
+                  >
+                  <a
+                    href="events.html#sponsorship"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Sponsorship</a
+                  >
+                </div>
+              </div>
+              <div class="relative group">
+                <button
+                  class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium flex items-center"
+                >
+                  Alumni Stories <i class="fas fa-chevron-down ml-1"></i>
+                </button>
+                <div
+                  class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300"
+                >
+                  <a
+                    href="stories.html"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Featured Alumni</a
+                  >
+                  <a
+                    href="stories.html#submit"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Submit Story</a
+                  >
+                </div>
+              </div>
+              <!-- <div class="relative group">
+                            <button class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium flex items-center">
+                                Career <i class="fas fa-chevron-down ml-1"></i>
+                            </button>
+                            <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                                <a href="career.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Job Listings</a>
+                                <a href="career.html#internships" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Internships</a>
+                                <a href="career.html#training" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Training</a>
+                                <a href="career.html#resume" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Resume Upload</a>
+                            </div>
+                        </div> -->
+              <div class="relative group">
+                <button
+                  class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium flex items-center"
+                >
+                  Alumni Portal <i class="fas fa-chevron-down ml-1"></i>
+                </button>
+                <div
+                  class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300"
+                >
+                  <a
+                    href="portal.html#login"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Login</a
+                  >
+                  <a
+                    href="portal.html#register"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    >Register</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="md:hidden">
+            <button
+              id="mobile-menu-button"
+              class="text-gray-700 hover:text-blue-600 focus:outline-none focus:text-blue-600"
+            >
+              <i class="fas fa-bars text-xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="mobile-menu" class="md:hidden hidden">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+          <a
+            href="index.html"
+            class="text-gray-700 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="text-blue-600 block px-3 py-2 rounded-md text-base font-medium"
+            >About Us</a
+          >
+          <a
+            href="events.html"
+            class="text-gray-700 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium"
+            >Events</a
+          >
+          <a
+            href="stories.html"
+            class="text-gray-700 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium"
+            >Alumni Stories</a
+          >
+          <a
+            href="career.html"
+            class="text-gray-700 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium"
+            >Career</a
+          >
+          <a
+            href="portal.html"
+            class="text-gray-700 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium"
+            >Alumni Portal</a
+          >
+        </div>
+      </div>
+    </nav>
+
+<section
+  class="hero-section text-blue-600 py-20 relative"
+  style="
+    background: url('images/image 11.jpg') center center/cover no-repeat;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+  "
+>
+  <!-- Opacity overlay -->
+  <div class="absolute inset-0 bg-black opacity-50"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <div
+      class="inline-block bg-white/30 backdrop-blur-md p-8 rounded-lg animate-fadeIn"
+    >
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">
+        About Our Alumni Network
+      </h1>
+      <p class="text-xl md:text-2xl max-w-3xl mx-auto">
+        Connecting graduates, fostering lifelong relationships, and building
+        a stronger community together.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Mission & Vision Section -->
+<section id="mission" class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+        Our Mission & Vision
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+      <div
+        class="bg-blue-100 p-8 rounded-xl transition-transform transform hover:-translate-y-2 hover:shadow-2xl duration-300"
+      >
+        <div class="text-center mb-6">
+          <i class="fas fa-bullseye text-4xl text-blue-600 mb-4"></i>
+          <h3 class="text-2xl font-bold text-gray-900">Our Mission</h3>
+        </div>
+        <p class="text-gray-700 text-lg leading-relaxed">
+          The mission of the Madhyanchal Professional University is to make
+          distinction in today’s education, revolutionize the imagination of
+          students and to be counted as the best university for human
+          development, creation of knowledge thereby contributing to society
+          through the pursuit of education, learning and research at the
+          highest international levels of excellence
+        </p>
+      </div>
+
+      <div
+        class="bg-purple-100 p-8 rounded-xl transition-transform transform hover:-translate-y-2 hover:shadow-2xl duration-300"
+      >
+        <div class="text-center mb-6">
+          <i class="fas fa-eye text-4xl text-purple-600 mb-4"></i>
+          <h3 class="text-2xl font-bold text-gray-900">Our Vision</h3>
+        </div>
+        <p class="text-gray-700 text-lg leading-relaxed">
+          To emerge as an outstanding university in creating and
+          disseminating knowledge by, and providing students a
+          extraordinary, outstanding unparallel learning experience in
+          Science, Technology, Medicine, Pharmacy, Nursing, Agriculture,
+          Humanities, Management & commerce that will bring wisdom,
+          innovation and positive transformation to the vibrant society to
+          uplift the life style of rural citizens
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Team Section -->
+    <section id="team" class="py-16 bg-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 js-fade-in">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Meet Our Team
+          </h2>
+          <p class="text-xl text-gray-600">
+            The dedicated professionals behind our alumni network
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift js-fade-in transition-transform transform hover:-translate-y-2 hover:shadow-2xl duration-300"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=2070&auto=format&fit=crop"
+              alt="Director"
+              class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-500"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">
+                Manvijay Singh
+              </h3>
+              <p class="text-blue-600 font-medium mb-3">Dean Of Engineer</p>
+              <p class="text-gray-600">
+                As the Dean of PCST, Manvijay Singh has been instrumental in fostering a culture of innovation,
+                discipline, and holistic development. With years of academic and administrative experience, 
+                they continue to inspire students and faculty to achieve excellence and contribute meaningfully
+                to society.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift js-fade-in transition-transform transform hover:-translate-y-2 hover:shadow-2xl duration-300"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop"
+              alt="Programs Manager"
+              class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-500"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Animesh Dubey</h3>
+              <p class="text-blue-600 font-medium mb-3">HOD-CSE Department</p>
+              <p class="text-gray-600">
+              Heading the Department of Computer Science & Engineering, Animesh Dubey has been the
+              guiding force behind student success. With expertise in emerging technologies and a strong
+              focus on research and skill-building, they prepare students to excel in industry and academia alike.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift js-fade-in transition-transform transform hover:-translate-y-2 hover:shadow-2xl duration-300"
+          >
+            <img
+              src="images\WhatsApp Image 2025-09-15 at 09.48.27_250924ba.jpg"
+              alt="Communications Coordinator"
+              class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-500"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">
+                Afreen Khan
+              </h3>
+              <p class="text-blue-600 font-medium mb-3">
+                Our Mentor
+              </p>
+              <p class="text-gray-600">
+                Known for her dedication and approachable nature, Afreen Khan has played a key role
+                in shaping the academic journey of countless students. Her commitment to quality teaching,
+                mentorship, and encouragement has left a lasting impression on the CSE community at PCST.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 js-fade-in">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Photo Gallery
+          </h2>
+          <p class="text-xl text-gray-600">
+            Memories from our alumni events and gatherings
+          </p>
+        </div>
+
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"
+        >
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover-lift js-fade-in"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?q=80&w=2070&auto=format&fit=crop"
+              alt="Alumni Event"
+              class="w-full h-48 object-cover transform hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover-lift js-fade-in"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=2070&auto=format&fit=crop"
+              alt="Networking Event"
+              class="w-full h-48 object-cover transform hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover-lift js-fade-in"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2070&auto=format&fit=crop"
+              alt="Conference"
+              class="w-full h-48 object-cover transform hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover-lift js-fade-in"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=2070&auto=format&fit=crop"
+              alt="Graduation"
+              class="w-full h-48 object-cover transform hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover-lift js-fade-in"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=2070&auto=format&fit=crop"
+              alt="Workshop"
+              class="w-full h-48 object-cover transform hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover-lift js-fade-in"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1591115765373-5207764f72e7?q=80&w=2070&auto=format&fit=crop"
+              alt="Reunion"
+              class="w-full h-48 object-cover transform hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover-lift js-fade-in"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2070&auto=format&fit=crop"
+              alt="Awards Ceremony"
+              class="w-full h-48 object-cover transform hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover-lift js-fade-in"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=2070&auto=format&fit=crop"
+              alt="Campus Visit"
+              class="w-full h-48 object-cover transform hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="py-16 bg-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Latest News
+          </h2>
+          <p class="text-xl text-gray-600">
+            Stay updated with our alumni network
+          </p>
+        </div>
+
+        <div
+          id="news-container"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+        >
+          <!-- News articles will be loaded dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer (Same as index.html) -->
+    <footer class="bg-gray-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+            <h3
+              class="text-lg font-semibold mb-4 border-b border-primary-indigo/50 pb-1"
+            >
+              Contact Us
+            </h3>
+            <div class="space-y-2 text-gray-300 text-sm">
+              <p class="hover:text-white transition duration-200">
+                <i class="fas fa-map-marker-alt mr-2 text-primary-indigo"></i
+                >Patel Group of Institute, Ratibad, Madhya Pradesh 462044
+              </p>
+              <p class="hover:text-white transition duration-200">
+                <i class="fas fa-phone mr-2 text-primary-indigo"></i>0755 289
+                6281
+              </p>
+              <p class="hover:text-white transition duration-200">
+                <i class="fas fa-envelope mr-2 text-primary-indigo"></i
+                >alumni@pgoi.edu
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <h3
+              class="text-lg font-semibold mb-4 border-b border-primary-indigo/50 pb-1"
+            >
+              Quick Links
+            </h3>
+            <div class="space-y-2 text-sm">
+              <a
+                href="index.html"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Home</a
+              >
+              <a
+                href="about.html"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >About Us</a
+              >
+              <a
+                href="events.html"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Events</a
+              >
+              <a
+                href="stories.html"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Alumni Stories</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <h3
+              class="text-lg font-semibold mb-4 border-b border-primary-indigo/50 pb-1"
+            >
+              Programs
+            </h3>
+            <div class="space-y-2 text-sm">
+              <a
+                href="#"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Mentorship</a
+              >
+              <a
+                href="#"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Professional Development</a
+              >
+              <a
+                href="#"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Networking</a
+              >
+              <a
+                href="#"
+                class="block text-gray-300 hover:text-accent-teal active:text-accent-teal transition duration-200"
+                >Volunteer Opportunities</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <h3
+              class="text-lg font-semibold mb-4 border-b border-primary-indigo/50 pb-1"
+            >
+              Follow Us
+            </h3>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="text-gray-300 hover:text-accent-teal active:text-accent-teal text-2xl transition duration-300 transform hover:scale-110 active:scale-110"
+                ><i class="fab fa-facebook-square"></i
+              ></a>
+              <a
+                href="#"
+                class="text-gray-300 hover:text-accent-teal active:text-accent-teal text-2xl transition duration-300 transform hover:scale-110 active:scale-110"
+                ><i class="fab fa-twitter-square"></i
+              ></a>
+              <a
+                href="#"
+                class="text-gray-300 hover:text-accent-teal active:text-accent-teal text-2xl transition duration-300 transform hover:scale-110 active:scale-110"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a
+                href="#"
+                class="text-gray-300 hover:text-accent-teal active:text-accent-teal text-2xl transition duration-300 transform hover:scale-110 active:scale-110"
+                ><i class="fab fa-instagram-square"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm"
+        >
+          <p>
+            &copy; 2025 PGOI Alumni Network. All rights reserved. | Built with
+            ❤️ and Tailwind CSS.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
